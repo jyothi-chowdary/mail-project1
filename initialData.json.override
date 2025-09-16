@@ -1,0 +1,18 @@
+[
+  {
+    "id": "cat-1",
+    "name": "CSPM Executive dashboard",
+    "widgets": [
+      { "id": "w-1", "name": "Summary", "text": "High level summary metrics..." },
+      { "id": "w-2", "name": "Alerts", "text": "Recent alerts and issues." }
+    ]
+  },
+  {
+    "id": "cat-2",
+    "name": "Security Overview",
+    "widgets": [
+      { "id": "w-3", "name": "Top Risks", "text": "List of top risks." },
+      { "id": "w-4", "name": "Compliance", "text": "Compliance status." }
+    ]
+  }
+]

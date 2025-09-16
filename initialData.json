@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cat-cnapp",
+    "name": "CSPM Executive Dashboard",
+    "widgets": [
+      {
+        "id": "w-c1",
+        "name": "Cloud Accounts",
+        "text": "2 Total\\nConnected (2)\\nNot Connected (2)"
+      },
+      {
+        "id": "w-c2",
+        "name": "Cloud Account Risk Assessment",
+        "text": "9659 Total\\nFailed (1689)\\nWarning (681)\\nNot available (36)\\nPassed (7253)"
+      },
+      {
+        "id": "w-c3",
+        "name": "Add Widget",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-cwpp",
+    "name": "CWPP Dashboard",
+    "widgets": [
+      {
+        "id": "w-w1",
+        "name": "Top 5 Namespace Specific Alerts",
+        "text": ""
+      },
+      {
+        "id": "w-w2",
+        "name": "Workload Alerts",
+        "text": ""
+      },
+      {
+        "id": "w-w3",
+        "name": "Add Widget",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "id": "cat-registry",
+    "name": "Registry Scan",
+    "widgets": [
+      {
+        "id": "w-r1",
+        "name": "Image Risk Assessment",
+        "text": ""
+      },
+      {
+        "id": "w-r2",
+        "name": "Image Security Issues",
+        "text": ""
+      },
+      {
+        "id": "w-r3",
+        "name": "Add Widget",
+        "text": ""
+      }
+    ]
+  }
+]
